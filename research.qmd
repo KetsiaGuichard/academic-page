@@ -1,7 +1,7 @@
 ::: {.content-visible when-profile="french"}
 ### Pré-publication
 
-- **Optimal Transport-Based Clustering of Attributed Graphs with an Application to Road Traffic Data** [(ArXiv 🔗)](https://arxiv.org/abs/2512.15570), soumis
+- **Optimal Transport-Based Clustering of Attributed Graphs with an Application to Road Traffic Data** [(ArXiv 🔗)](https://arxiv.org/abs/2512.15570), en révision
 - **Integrating Structure and Attributes for Transportation Network Partitioning via Optimal Transport** [(ArXiv 🔗)](https://arxiv.org/abs/2607.24506), soumis
 
 ### Conférences & Séminaires
@@ -29,7 +29,7 @@
 
 ### Preprint
 
-- **Optimal Transport-Based Clustering of Attributed Graphs with an Application to Road Traffic Data** [(ArXiv 🔗)](https://arxiv.org/abs/2512.15570), submitted
+- **Optimal Transport-Based Clustering of Attributed Graphs with an Application to Road Traffic Data** [(ArXiv 🔗)](https://arxiv.org/abs/2512.15570), under review
 - **Integrating Structure and Attributes for Transportation Network Partitioning via Optimal Transport** [(ArXiv 🔗)](https://arxiv.org/abs/2607.24506), submitted
 
 ### Talks
