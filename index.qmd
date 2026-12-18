@@ -21,6 +21,14 @@ Docteure en statistique, j’ai soutenu ma thèse, intitulée *Learning Structur
 Mes travaux de recherche portent sur le partitionnement de graphes à attributs hétérogènes par des méthodes issues du transport optimal, et plus particulièrement fondées sur la distance de Gromov–Wasserstein. Ils s’inscrivent plus largement dans le champ de la classification non supervisée et de l’analyse de données structurées, notamment les graphes et les données fonctionnelles. Ces recherches trouvent des applications concrètes dans l’étude des mobilités et des réseaux de transport.
 
 Diplômée de l’ENSAI, j’ai également exercé pendant six ans en tant que Data Scientist. Cette expérience professionnelle m’a permis de développer une solide expertise dans l’analyse de données réelles, ainsi que dans l’interprétation et la valorisation des résultats statistiques. Mon parcours, à la croisée de la recherche académique et de l'expérience professionnelle, nourrit mon intérêt pour les développements méthodologiques en statistique et leurs applications à des problématiques concrètes.
+
+## Actualités 
+
+Je co-organise la 15e édition de [Young Statisticians and Probabilists Day](https://ysp2027.sciencesconf.org/) avec le [Groupe Jeunes Statisticien.ne.s](https://www.sfds.asso.fr/fr/jeunes_statisticiens/468-les_jeunes_statisticiens/) de la [SFDS](https://www.sfds.asso.fr/).
+La journée aura lieu le **15 janvier 2027** à Sorbonne Université, Campus Jussieu, et comporte notamment une session sur la statistique géométrique !
+
+Infos et inscription : [https://ysp2027.sciencesconf.org/](https://ysp2027.sciencesconf.org/)
+
 :::
 
 ::: {.content-visible when-profile="english"}
@@ -29,4 +37,12 @@ I hold a PhD in Statistics, having defended my thesis, *Learning Structure in He
 My research focuses on partitioning heterogeneous attributed graphs using optimal transport methods, particularly those based on the Gromov–Wasserstein distance. More broadly, my work lies at the intersection of unsupervised learning and structured data analysis, with a particular interest in graphs and functional data. My research also addresses practical applications in mobility analysis and transportation networks.
 
 I graduated from ENSAI and subsequently worked for six years as a Data Scientist. This professional experience allowed me to develop strong expertise in real-world data analysis, as well as in the interpretation and communication of statistical results. My background, combining academic research and industry experience, has shaped my interest in methodological developments in statistics and their applications to real-world problems.
+
+## News 
+
+I am co-organising the 15th edition of the [Young Statisticians and Probabilists Day](https://ysp2027.sciencesconf.org/) together with the [Young Statisticians Group](https://www.sfds.asso.fr/fr/jeunes_statisticiens/468-les_jeunes_statisticiens/) of the [French Statistical Society (SFDS)](https://www.sfds.asso.fr/).
+The event will take place on **January 15, 2027**, at Sorbonne Université, Jussieu Campus, and will feature, among other topics, a session on **Geometric Statistics**.
+
+Further information and registration: [https://ysp2027.sciencesconf.org/](https://ysp2027.sciencesconf.org/)
+
 :::
